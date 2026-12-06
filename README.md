@@ -1,4 +1,6 @@
 # Resume - Ming Chia Wu
+
+[English résumé website](https://thai-wu-resume.ggttoo44.chatgpt.site/en/) | [中文履歷](https://thai-wu-resume.ggttoo44.chatgpt.site/)
 > Just as every company looks for the right employees, I am also searching for the perfect company to work with. It's like dating – mutual satisfaction is essential for a successful partnership.
 
 - ### **Personal Information**
@@ -38,7 +40,9 @@
 
 - ### **Personality and Work Traits**
 
-> 1. **Over 12 years of software development experience, with more than 10 years in the gaming industry. Possess four years of management experience, specializing in various game development areas such as slot machines, card games, fishing games, and mahjong. Experienced in architecture design, risk control, and RTP management. Proficient in handling high concurrency and enjoys sharing development experiences. Capable of taking on the role of a technical manager.**
+> 1. **Approximately 13 years and 9 months in software development, including about 12 years in gaming and iGaming, and 7 years and 2 months in technical leadership roles with team-management responsibilities. I specialize in Go, TypeScript/Node.js, high-concurrency backends, game platforms, distributed wallets, system architecture, risk controls, and RTP management.**
+>
+> Tenure is calculated from the employment table through November 2026. Months shared by two roles or promotions count only once; career gaps are excluded. Leadership tenure covers the listed director and manager roles at Centralize, Paradise Games, and YingMan; it is not a claim of continuous direct people management. Gama tenure follows the employment table and is not included in the leadership total.
 > 2. **Excellent team communication skills, emphasizing interpersonal relationships, actively listening to others' ideas, demonstrating empathy, and offering practical solutions. Provides meticulous guidance.**
 > 3. **Strong endurance and attention to detail. Dedication and commitment to fulfilling job responsibilities, valuing work and continuous technical improvement. Self-management skills are exceptional, and a proactive problem solver with a high degree of initiative.**
 
@@ -109,7 +113,7 @@
       3. Led the team in developing the entertainment casino platform.
       4. Led the team in developing USDT wallet services.
 
-- #### **Paradise Games - Electronic Gaming Department - Game Department Manager / Principal Software Engineer / Principal Software Architect (Managed 55 people) 2021 / 1 ~ 2021 / 10**
+- #### **Paradise Games - Electronic Gaming Department - Game Department Manager / Principal Software Engineer / Principal Software Architect (Nearly 30 direct engineering reports; cross-functional department of up to 55) 2021 / 1 ~ 2021 / 10**
 
     - **Project Development:** WebSocket core development, electronic gaming platform development, game bet query platform, backend management operation platform.
 
@@ -168,6 +172,10 @@
       6. Developed functionality for promotional server architecture, enabling dynamic loading of platform-specific requirements such as first deposit promotions, cashback promotions, agent commissions, and deposit gifts. 
       7. Developed an Android mobile app for live Baccarat operators, along with the corresponding API server.
     
+- ### Independent Project: Afterlight (餘電)
+
+  Developing a third-person survival game in Godot 4 since September 2026. I break requirements into tasks with acceptance criteria and separate implementation, independent review, and validation. When automated checks disagree with real gameplay input, I preserve the failed evidence, reproduce the issue, and rerun the revised check. This independent project is not included in employment tenure.
+
 - ### Portfolio
 
    1. A server example written in Node.js, with benchmark data. It transfers backend JSON to binary to reduce transmission costs. On the frontend, it uses a custom SDK to convert it back to JSON format.
